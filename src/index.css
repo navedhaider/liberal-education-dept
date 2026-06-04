@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0d2240;
+  --color-navy-light: #163459;
+  --color-gold: #c8973a;
+  --color-cream: #faf7f2;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Source Sans 3', system-ui, sans-serif;
+  background: #fff;
+  color: #1a1a2e;
+  margin: 0;
+  padding: 0;
+}
+
+/* Form inputs */
+.form-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 6px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 15px;
+  color: #1a1a2e;
+  background: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+}
+.form-input:focus {
+  border-color: #0d2240;
+  box-shadow: 0 0 0 3px rgba(13,34,64,0.08);
+}
+.form-input.error { border-color: #dc2626; }
+
+/* Buttons */
+.btn-primary {
+  background: #0d2240; color: #fff;
+  padding: 12px 28px; border-radius: 6px;
+  font-family: 'Source Sans 3', sans-serif; font-weight: 600; font-size: 15px;
+  border: none; cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  display: inline-flex; align-items: center; gap: 8px;
+}
+.btn-primary:hover { background: #163459; transform: translateY(-1px); }
+.btn-primary:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+.btn-gold {
+  background: #c8973a; color: #fff;
+  padding: 12px 28px; border-radius: 6px;
+  font-family: 'Source Sans 3', sans-serif; font-weight: 600; font-size: 15px;
+  border: none; cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  display: inline-flex; align-items: center; gap: 8px;
+}
+.btn-gold:hover { background: #a67a28; transform: translateY(-1px); }
+.btn-gold:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+.btn-outline {
+  background: transparent; color: #0d2240;
+  padding: 11px 26px; border-radius: 6px;
+  font-family: 'Source Sans 3', sans-serif; font-weight: 600; font-size: 15px;
+  border: 2px solid #0d2240; cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex; align-items: center; gap: 8px;
+}
+.btn-outline:hover { background: #0d2240; color: #fff; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #0d2240; border-radius: 4px; }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeInUp { animation: fadeInUp 0.7s ease both; }
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
